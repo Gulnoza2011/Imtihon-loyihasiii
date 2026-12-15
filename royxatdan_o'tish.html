@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royxatdan o'tish</title>
+</head>
+
+<body>
+    <a href="127.0.0.1:5500/index.html">Asosiy mazmunga o'tish</a>
+    <br>
+    <p><b>IT Academy</b>•HTML imtihoni uchun na'muna</p>
+    <br>
+    <nav>
+        <a href="127.0.0.1:5500/index.html">Bosh sahifa|</a>
+        <a href="127.0.0.1:5500/kurslar.html">Kurslar|</a>
+        <a href="127.0.0.1:5500/royxatdan_o'tish.html">Ro'yxatdan o'tish|</a>
+        <a href="127.0.0.1:5500/aloqa.html">Aloqa|</a>
+    </nav>
+    <hr>
+    <h1>Ro'yhatdan o'tish</h1>
+    <p>Formani sinash uchun o'ylab topilgan ma'lumotlardan foydalaning.Natija brauzerda ko'rsatiladi.*bilan belgilangan
+        maydonlar majburiy.</p>
+    <form>
+        <fieldset>
+            <legend>Shaxsiy ma'lumotlar</legend>
+            <label for="name">Ismingiz*</label>
+            <input type="text" name="Masalan,Ali" id="name" placeholder="Masalan,Ali">
+            <label for="surname">Familyangiz*</label>
+            <input type="text" name="Masalan,Karimov" id="surname" placeholder="Masalan,Karimov">
+            <label for="data">Tug'ilgan sanangiz</label>
+            <input type="date" name="@" id="data">
+            <label for="age">Yoshingiz(10-65)</label>
+            <input type="number" name="$" id="age" placeholder="18">
+            <fieldset>
+                <legend>Jinsingiz</legend>
+                <input type="radio" name="!" id="q">Erkak
+                <input type="radio" name="@" id="w">Ayol
+            </fieldset>
+        </fieldset>
+    </form>
+    <form>
+        <fieldset>
+            <legend>Aloqa ma'lumotlari</legend>
+            <label for="telnumber">Telefon raqami*</label>
+            <input type="number" name="+998901234567" id="telnumber" placeholder="+998901234567"><br>
+            Masalan,+998901234567 yoki +998901234567
+            <br>
+            <label for="email">Elektron pochta*</label>
+            <input type="email" name="ali@example.com" id="email" placeholder="ali@example.com">
+            <label for="password">Sinov paroli(kamida 8 belgi)*</label>
+            <input type="password" name="Kamida 8belgi" id="password" placeholder="Kamida 8belgi">
+            <br>
+            <label for="example">Telegram portfolio havolasi</label>
+            <input type="email" name="https://example.com" id="example" placeholder="https://example.com">
+            <label for="profileImage">Profil rasmi</label>
+            <input type="file" id="profilImage" accept="image/*" hidden>
+            <label for="profilImage" class="upload-btn">
+                Faylni tanlang
+            </label>
+            <style>
+                .upload-btn {
+                    display: inline-block;
+                    background-color: #007bff;
+                    color: white;
+                    padding: 10px 20px;
+                    border-radius: 8px;
+                    cursor: pointer;
+                    font-size: 16px;
+                }
+            </style>
+        </fieldset>
+    </form>
+    <form>
+        <fieldset>
+            <legend>Ta'lim ma'lumotlari</legend>
+            <label for="course">Kursni tanlang*</label>
+            <select id="course" name="course" required>
+                <option value="" disabled selected>Kursni tanlang</option>
+
+                <optgroup label="IT">
+                    <option value="Frontend Development">
+                        Frontend Development
+                    </option>
+                    <option value="Python Programming">
+                        Python Programming
+                    </option>
+                    <option value="Graphic Design">
+                        Graphic Design
+                    </option>
+                </optgroup>
+
+                <optgroup label="Tillar">
+                    <option value="Ingliz tili">Ingliz tili</option>
+                    <option value="Rus tili">Rus tili</option>
+                </optgroup>
+            </select>
+
+            <style>
+                label {
+                    display: block;
+                    font-size: 20px;
+                    margin-bottom: 8px;
+                }
+
+                select {
+                    width: 100%;
+                    padding: 12px;
+                    font-size: 17px;
+                    border: 1px solid #888;
+                    border-radius: 6px;
+                    background: white;
+                    color: black;
+                    outline: none;
+                }
+
+                select:focus {
+                    border-color: #007bff;
+                }
+            </style>
+            <fieldset>
+                <legend>Ta'lim shakli*</legend>
+                <input type="radio" name="%" id="^">Offlayn
+                <input type="radio" name="!" id="@">Onlayn
+            </fieldset>
+            <fieldset>
+                <legend>Dars vaqti*</legend>
+                <input type="radio" name="dars" id="x">09:00-11:00
+                <input type="radio" name="q" id="e">14:00-16:00
+                <input type="radio" name="dart" id="r">17:00-19:00
+            </fieldset>
+            <fieldset>
+                <legend>Qaysi texnologiyalarni bilasz?</legend>
+                <input type="checkbox" name="z" id="c"> HTML
+                <input type="checkbox" name="b" id="m">Css
+                <input type="checkbox" name="s" id="d">JavaScript
+                <input type="checkbox" name="f" id="g">Python
+            </fieldset>
+            <label for="fikr">Nima uchun ushbu kursni tanladingiz?</label>
+            <textarea name="fikr" id="fikr">Fikringizni shu yerga yozing</textarea>
+            <input type="checkbox" name="l" id="k">Namuna qoidalariga roziman*
+            <p>Namuna qoidasi-forma uchun faqat sinov ma'lumotlarini ishlating</p>
+        </fieldset>
+    </form>
+    <div id="natija">Forma tekshiruv natijasi shu yerda korinadi.</div>
+    <button>Ro'yxatdan o'tishni sinash</button>
+    <script>
+        function tekshir() {
+            document.getElementById("Natija").innerHTML = "Forma muvaffaqiyatli tekshirildi!"
+        }
+    </script>
+    <h3>Kurs tanlashda yordam</h3>
+    <p>Avval<a href="127.0.0.1:5500/kurslar.html">dars jadvalini ko'rib chiqing</a>yoki aloqa sahifasini oching.</p>
+    <hr>
+    ©2026IT Academy•Namuna muallifi-Shu IT Academyda o'quvchi:Najmiddinova Gulnoza
+    <br>
+    <a href="127.0.0.1:5500/aloqa.html">Aloqa ma'lumotlkari</a>
+    <a href="127.0.0.1:5500/index.html">Sahifa boshiga qaytish</a>
+</body>
+
+</html>
